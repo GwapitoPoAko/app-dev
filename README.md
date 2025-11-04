@@ -1,2 +1,2 @@
-# app-dev
-My first repository
+#H1 HUNTER X HUNTER
+** a Japanese manga and anime series about a young boy named Gon Freecss who becomes a Hunter to find his father, Ging, a legendary Hunter who left him years ago. To do this, Gon must pass the rigorous Hunter Exam where he meets and befriends his closest companions, Killua, Kurapika, and Leorio. The series features fantastical beasts, unique power systems based on manipulating aura (Nen), intricate characters, and mature themes that become more evident as the story progresses. **
